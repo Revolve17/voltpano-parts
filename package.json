@@ -1,0 +1,17 @@
+{
+  "name": "voltpano-parts",
+  "version": "0.1.0",
+  "description": "Order-code generator and selection data for electrical panel components (MCBs, contactors) from Schneider, ABB, Siemens, Hager, Eaton, Chint and LS Electric.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["electrical", "panel", "switchgear", "mcb", "contactor", "part-number", "bom", "automation", "plc", "voltpano"],
+  "author": "Berke Aykın",
+  "license": "MIT",
+  "homepage": "https://voltpano.com",
+  "engines": { "node": ">=18" }
+}
